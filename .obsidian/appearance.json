@@ -3,5 +3,6 @@
   "cssTheme": "ITS Theme",
   "enabledCssSnippets": [
     "dnd5e-compendium"
-  ]
+  ],
+  "showRibbon": true
 }
